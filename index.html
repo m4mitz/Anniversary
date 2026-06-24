@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary 💕</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Floating Hearts Canvas -->
+  <canvas id="hearts-canvas"></canvas>
+
+  <!-- ── LOCK SCREEN ── -->
+  <div id="lock-screen">
+    <div class="lock-content">
+      <div class="lock-icon">🔐</div>
+      <h1>For Someone Special</h1>
+      <p>Enter the password to unlock your surprise</p>
+      <div class="password-field">
+        <input type="password" id="password-input" placeholder="Enter password…" maxlength="30" autocomplete="off" />
+        <button id="unlock-btn">Unlock ✨</button>
+      </div>
+      <p class="hint" id="password-hint">Hint: the year we met ❤️</p>
+      <p class="error-msg" id="error-msg"></p>
+    </div>
+    <div class="lock-hearts"></div>
+  </div>
+
+  <!-- ── MAIN SITE ── -->
+  <div id="main-site" class="hidden">
+
+    <!-- NAV -->
+    <nav id="nav">
+      <span class="nav-logo">💕</span>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#letter">Letter</a></li>
+        <li><a href="#timeline">Memories</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reasons">Reasons</a></li>
+        <li><a href="#wishes">Wishes</a></li>
+      </ul>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="hero">
+      <div class="hero-content">
+        <div class="heart-pulse">♥</div>
+        <h1 class="hero-title">Happy Anniversary</h1>
+        <p class="hero-sub">To the one who makes every day feel like magic</p>
+        <div class="anniversary-badge">
+          <span class="badge-number" id="years-count">?</span>
+          <span class="badge-label">Years of Love</span>
+        </div>
+        <a href="#letter" class="cta-btn scroll-btn">Open Your Letter ↓</a>
+      </div>
+      <div class="hero-deco left">❀</div>
+      <div class="hero-deco right">❀</div>
+    </section>
+
+    <!-- ── LOVE LETTER ── -->
+    <section id="letter">
+      <div class="section-inner">
+        <h2 class="section-title">A Letter From the Heart</h2>
+        <div class="letter-envelope" id="letter-envelope">
+          <div class="envelope-front">
+            <div class="envelope-seal">💌</div>
+            <p>Click to open</p>
+          </div>
+          <div class="envelope-back hidden">
+            <div class="letter-paper">
+              <p class="letter-salutation">My Dearest,</p>
+              <p>
+                There are moments in life that reshape everything — and meeting you
+                was one of them. You walked in and made the ordinary feel
+                extraordinary, and I have never been the same since.
+              </p>
+              <p>
+                Every laugh we've shared, every quiet evening, every adventure and
+                every challenge faced side by side — they have all become the most
+                treasured chapters of my story. And you, without question, are my
+                favourite person in it.
+              </p>
+              <p>
+                Today I celebrate not just the years but every single day that
+                brought us here. Thank you for your kindness, your patience, and
+                your love that somehow keeps growing.
+              </p>
+              <p>
+                Here's to every anniversary still to come. I choose you — again and
+                always.
+              </p>
+              <p class="letter-sign">Forever yours, with all my love 💕</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TIMELINE ── -->
+    <section id="timeline">
+      <div class="section-inner">
+        <h2 class="section-title">Our Story So Far</h2>
+        <div class="timeline">
+
+          <div class="timeline-item left" data-aos>
+            <div class="tl-dot">💫</div>
+            <div class="tl-card">
+              <span class="tl-date">Chapter 1</span>
+              <h3>The Day We Met</h3>
+              <p>A chance encounter that changed everything. Neither of us knew it then, but the universe had already written the rest.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item right" data-aos>
+            <div class="tl-dot">🌹</div>
+            <div class="tl-card">
+              <span class="tl-date">Chapter 2</span>
+              <h3>Our First Date</h3>
+              <p>Nervous smiles, shared laughter, and the quiet realisation that this was the beginning of something beautiful.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item left" data-aos>
+            <div class="tl-dot">✈️</div>
+            <div class="tl-card">
+              <span class="tl-date">Chapter 3</span>
+              <h3>Adventures Together</h3>
+              <p>New places, new memories, always better because you were there beside me every step of the way.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item right" data-aos>
+            <div class="tl-dot">🏠</div>
+            <div class="tl-card">
+              <span class="tl-date">Chapter 4</span>
+              <h3>Building Our World</h3>
+              <p>The cozy evenings, the inside jokes, the rituals that became home — all because of you.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item left" data-aos>
+            <div class="tl-dot">🌟</div>
+            <div class="tl-card">
+              <span class="tl-date">Today</span>
+              <h3>This Anniversary</h3>
+              <p>Another year richer in love, laughter and memories. The best chapter yet — until the next one.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PHOTO GALLERY ── -->
+    <section id="gallery">
+      <div class="section-inner">
+        <h2 class="section-title">Our Moments</h2>
+        <p class="section-sub">A collection of memories we've made together</p>
+        <div class="gallery-grid">
+          <div class="gallery-card" style="--c:#ffd6e0" data-aos>
+            <div class="gallery-icon">🌅</div>
+            <p>Sunsets Together</p>
+          </div>
+          <div class="gallery-card tall" style="--c:#c9f0dd" data-aos>
+            <div class="gallery-icon">🌿</div>
+            <p>Nature Walks</p>
+          </div>
+          <div class="gallery-card" style="--c:#d6e4ff" data-aos>
+            <div class="gallery-icon">🍽️</div>
+            <p>Special Dinners</p>
+          </div>
+          <div class="gallery-card wide" style="--c:#fff3cd" data-aos>
+            <div class="gallery-icon">🎉</div>
+            <p>Celebrations</p>
+          </div>
+          <div class="gallery-card" style="--c:#f8d7f5" data-aos>
+            <div class="gallery-icon">📚</div>
+            <p>Lazy Sundays</p>
+          </div>
+          <div class="gallery-card" style="--c:#fde8d8" data-aos>
+            <div class="gallery-icon">☕</div>
+            <p>Morning Coffees</p>
+          </div>
+          <div class="gallery-card tall" style="--c:#dceeff" data-aos>
+            <div class="gallery-icon">✈️</div>
+            <p>Our Travels</p>
+          </div>
+          <div class="gallery-card" style="--c:#e8fcd4" data-aos>
+            <div class="gallery-icon">🎶</div>
+            <p>Our Songs</p>
+          </div>
+        </div>
+        <p class="gallery-note">💡 Tip: You can replace these cards with real photos — just drop your images in an <code>images/</code> folder and update the gallery section in <code>index.html</code>.</p>
+      </div>
+    </section>
+
+    <!-- ── REASONS ── -->
+    <section id="reasons">
+      <div class="section-inner">
+        <h2 class="section-title">Reasons I Love You</h2>
+        <p class="section-sub">Click any card to reveal a reason ❤️</p>
+        <div class="reasons-grid">
+          <div class="reason-card" data-reason="Your laugh makes every room brighter 😄">
+            <div class="card-front"><span>1</span></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="reason-card" data-reason="The way you make me feel safe just by being there 🤗">
+            <div class="card-front"><span>2</span></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="reason-card" data-reason="Your kindness towards everyone around you 🌸">
+            <div class="card-front"><span>3</span></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="reason-card" data-reason="How you remember the little things that matter to me 🧠">
+            <div class="card-front"><span>4</span></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="reason-card" data-reason="The adventures you make me brave enough to take ✈️">
+            <div class="card-front"><span>5</span></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="reason-card" data-reason="Your patience when I need it most 💆">
+            <div class="card-front"><span>6</span></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="reason-card" data-reason="The way you look when you don't know I'm watching 🥰">
+            <div class="card-front"><span>7</span></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="reason-card" data-reason="You make ordinary moments feel extraordinary 🌟">
+            <div class="card-front"><span>8</span></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="reason-card" data-reason="Simply: you are my favourite person 💕">
+            <div class="card-front"><span>9</span></div>
+            <div class="card-back"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ANNIVERSARY WISHES ── -->
+    <section id="wishes">
+      <div class="section-inner">
+        <h2 class="section-title">Wishes For Us</h2>
+        <div class="wishes-carousel">
+          <button class="carousel-btn prev" id="prev-wish">‹</button>
+          <div class="wish-stage">
+            <div class="wish-card active">
+              <div class="wish-icon">🌺</div>
+              <p>"May we always find our way back to each other, no matter how far the road wanders."</p>
+            </div>
+            <div class="wish-card">
+              <div class="wish-icon">🔥</div>
+              <p>"May our love stay as warm as the spark that started it all."</p>
+            </div>
+            <div class="wish-card">
+              <div class="wish-icon">🌙</div>
+              <p>"May every night feel as peaceful as falling asleep beside the person you love most."</p>
+            </div>
+            <div class="wish-card">
+              <div class="wish-icon">🎉</div>
+              <p>"May we keep celebrating every anniversary with the same joy we feel today."</p>
+            </div>
+            <div class="wish-card">
+              <div class="wish-icon">💫</div>
+              <p>"May life bring us a thousand more moments worth remembering together."</p>
+            </div>
+          </div>
+          <button class="carousel-btn next" id="next-wish">›</button>
+        </div>
+        <div class="wish-dots" id="wish-dots"></div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+      <div class="footer-heart">❤️</div>
+      <p>Made with love, just for you.</p>
+      <p class="footer-date" id="footer-date"></p>
+    </footer>
+
+    <!-- Confetti trigger -->
+    <button id="confetti-btn" title="Celebrate!">🎊</button>
+
+  </div><!-- /main-site -->
+
+  <script src="script.js"></script>
+</body>
+</html>
